@@ -121,17 +121,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "basic",          title: "Routine Maintenance",          price: "$120",          period: "/per service",          features: ["Oil Change", "Fluid Checks", "Tire Pressure", "Comprehensive Report"],
+          id: "basic",          title: "Routine Maintenance",          price: "€120",          period: "/per service",          features: ["Oil Change", "Fluid Checks", "Tire Pressure", "Comprehensive Report"],
           button: { text: "Book Now", href: "#contact" },
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=k8rnjg",          imageAlt: "automotive brand partner logo"
         },
         {
-          id: "standard",          title: "Full Performance",          price: "$295",          period: "/per service",          features: ["Routine + Brake Inspection", "Battery Test", "A/C Performance Check", "Premium Wash"],
+          id: "standard",          title: "Full Performance",          price: "€295",          period: "/per service",          features: ["Routine + Brake Inspection", "Battery Test", "A/C Performance Check", "Premium Wash"],
           button: { text: "Book Now", href: "#contact" },
           imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg?_wi=3",          imageAlt: "automotive brand partner logo"
         },
         {
-          id: "premium",          title: "Luxury Care Package",          price: "$450",          period: "/per service",          features: ["Full Performance + Detailing", "Engine Cleaning", "Leather Condition", "Free Loaner Car"],
+          id: "premium",          title: "Luxury Care Package",          price: "€450",          period: "/per service",          features: ["Full Performance + Detailing", "Engine Cleaning", "Leather Condition", "Free Loaner Car"],
           button: { text: "Book Now", href: "#contact" },
           imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg?_wi=3",          imageAlt: "automotive brand partner logo"
         },
