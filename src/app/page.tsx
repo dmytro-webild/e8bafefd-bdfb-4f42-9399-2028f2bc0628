@@ -47,14 +47,14 @@ export default function LandingPage() {
       title="Precision Car Care You Can Trust"
       description="Luxurylevel service, honest repairs, and highly skilled workmanship—delivered with the personal touch PK Motors is known for."
       testimonials={[
-        { name: "Sarah J.", handle: "@sarahj", testimonial: "PK Motors treated my luxury sedan with such care. Truly the premium alternative to dealerships.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg", imageAlt: "luxury car garage interior" },
-        { name: "David M.", handle: "@davidm", testimonial: "Fast turnaround, clear pricing, and no intimidation. My new regular mechanic.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg", imageAlt: "luxury car garage interior" },
-        { name: "Emily R.", handle: "@emilyr", testimonial: "Excellent workmanship and honest advice. I recommend them to everyone in the community.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg", imageAlt: "luxury car garage interior" },
-        { name: "Michael T.", handle: "@michaelt", testimonial: "The attention to detail here is unmatched. My car feels brand new again.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/blurred-background-man-s-hand-glove-holds-wrench-front-broken-automobile_146671-16168.jpg", imageAlt: "luxury car garage interior" },
-        { name: "Jessica L.", handle: "@jessical", testimonial: "Professional, clean, and reliable. Finally, a shop I can trust with my exotic car.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/terms-service-conditions-rule-policy-regulation-concept_53876-124149.jpg", imageAlt: "luxury car garage interior" },
+        { name: "Sarah J.", handle: "@sarahj", testimonial: "PK Motors treated my luxury sedan with such care. Truly the premium alternative to dealerships.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg?_wi=1", imageAlt: "luxury car garage interior" },
+        { name: "David M.", handle: "@davidm", testimonial: "Fast turnaround, clear pricing, and no intimidation. My new regular mechanic.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg?_wi=1", imageAlt: "luxury car garage interior" },
+        { name: "Emily R.", handle: "@emilyr", testimonial: "Excellent workmanship and honest advice. I recommend them to everyone in the community.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg?_wi=1", imageAlt: "luxury car garage interior" },
+        { name: "Michael T.", handle: "@michaelt", testimonial: "The attention to detail here is unmatched. My car feels brand new again.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/blurred-background-man-s-hand-glove-holds-wrench-front-broken-automobile_146671-16168.jpg?_wi=1", imageAlt: "luxury car garage interior" },
+        { name: "Jessica L.", handle: "@jessical", testimonial: "Professional, clean, and reliable. Finally, a shop I can trust with my exotic car.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/terms-service-conditions-rule-policy-regulation-concept_53876-124149.jpg?_wi=1", imageAlt: "luxury car garage interior" },
       ]}
       buttons={[{ text: "Book Your Service", href: "#contact" }]}
-      imageSrc="http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg?_wi=2"
       avatars={[
         { src: "http://img.b2bpic.net/free-photo/cheerful-businesswomen-relaxing-cafe_53876-30774.jpg", alt: "Customer portrait 1" },
         { src: "http://img.b2bpic.net/free-photo/young-businesswoman-prepared-meeting_1098-2188.jpg", alt: "Customer portrait 2" },
@@ -76,7 +76,7 @@ export default function LandingPage() {
         { value: "500+", title: "Happy Clients" },
         { value: "100%", title: "Service Guarantee" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
@@ -90,21 +90,21 @@ export default function LandingPage() {
         {
           title: "Advanced Diagnostics",          description: "State-of-the-art computer diagnostic systems to identify issues with pinpoint accuracy.",          icon: Zap,
           mediaItems: [
-            { imageSrc: "http://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg?_wi=2" },
             { imageSrc: "http://img.b2bpic.net/free-vector/black-white-car-repair-icons_1284-727.jpg" }
           ]
         },
         {
           title: "Luxury Detailing",          description: "Comprehensive cleaning and restoration services to maintain your vehicle's aesthetic beauty.",          icon: Sparkles,
           mediaItems: [
-            { imageSrc: "http://img.b2bpic.net/free-photo/blurred-background-man-s-hand-glove-holds-wrench-front-broken-automobile_146671-16168.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/blurred-background-man-s-hand-glove-holds-wrench-front-broken-automobile_146671-16168.jpg?_wi=2" },
             { imageSrc: "http://img.b2bpic.net/free-photo/beautiful-car-interior-clean-up-service_23-2149212260.jpg" }
           ]
         },
         {
           title: "Transparent Quotes",          description: "Clear, detailed breakdown of all services and parts required before any work begins.",          icon: Shield,
           mediaItems: [
-            { imageSrc: "http://img.b2bpic.net/free-photo/terms-service-conditions-rule-policy-regulation-concept_53876-124149.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/terms-service-conditions-rule-policy-regulation-concept_53876-124149.jpg?_wi=2" },
             { imageSrc: "http://img.b2bpic.net/free-photo/white-blank-paper-with-stationeries-smartphone-wooden-table_23-2147885757.jpg" }
           ]
         },
@@ -128,12 +128,12 @@ export default function LandingPage() {
         {
           id: "standard",          title: "Full Performance",          price: "$295",          period: "/per service",          features: ["Routine + Brake Inspection", "Battery Test", "A/C Performance Check", "Premium Wash"],
           button: { text: "Book Now", href: "#contact" },
-          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg",          imageAlt: "automotive brand partner logo"
+          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg?_wi=3",          imageAlt: "automotive brand partner logo"
         },
         {
           id: "premium",          title: "Luxury Care Package",          price: "$450",          period: "/per service",          features: ["Full Performance + Detailing", "Engine Cleaning", "Leather Condition", "Free Loaner Car"],
           button: { text: "Book Now", href: "#contact" },
-          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg",          imageAlt: "automotive brand partner logo"
+          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg?_wi=3",          imageAlt: "automotive brand partner logo"
         },
       ]}
       title="Transparent Pricing"
