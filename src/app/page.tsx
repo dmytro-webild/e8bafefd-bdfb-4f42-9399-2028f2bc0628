@@ -67,7 +67,7 @@ export default function LandingPage() {
           handle: "@sarahj",
           testimonial: "PK Motors treated my luxury sedan with such care. Truly the premium alternative to dealerships.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg?_wi=1",
           imageAlt: "luxury car garage interior",
         },
         {
@@ -75,7 +75,7 @@ export default function LandingPage() {
           handle: "@davidm",
           testimonial: "Fast turnaround, clear pricing, and no intimidation. My new regular mechanic.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg?_wi=1",
           imageAlt: "luxury car garage interior",
         },
         {
@@ -83,7 +83,7 @@ export default function LandingPage() {
           handle: "@emilyr",
           testimonial: "Excellent workmanship and honest advice. I recommend them to everyone in the community.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg?_wi=1",
           imageAlt: "luxury car garage interior",
         },
         {
@@ -91,7 +91,7 @@ export default function LandingPage() {
           handle: "@michaelt",
           testimonial: "The attention to detail here is unmatched. My car feels brand new again.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/blurred-background-man-s-hand-glove-holds-wrench-front-broken-automobile_146671-16168.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/blurred-background-man-s-hand-glove-holds-wrench-front-broken-automobile_146671-16168.jpg?_wi=1",
           imageAlt: "luxury car garage interior",
         },
         {
@@ -99,7 +99,7 @@ export default function LandingPage() {
           handle: "@jessical",
           testimonial: "Professional, clean, and reliable. Finally, a shop I can trust with my exotic car.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/terms-service-conditions-rule-policy-regulation-concept_53876-124149.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/terms-service-conditions-rule-policy-regulation-concept_53876-124149.jpg?_wi=1",
           imageAlt: "luxury car garage interior",
         },
       ]}
@@ -109,7 +109,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/cheerful-businesswomen-relaxing-cafe_53876-30774.jpg",
@@ -155,7 +155,7 @@ export default function LandingPage() {
           title: "Service Guarantee",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
@@ -172,13 +172,13 @@ export default function LandingPage() {
           icon: Zap,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg?_wi=2",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-vector/black-white-car-repair-icons_1284-727.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg?_wi=3",
           imageAlt: "engine diagnostic service",
         },
         {
@@ -187,13 +187,13 @@ export default function LandingPage() {
           icon: Sparkles,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/blurred-background-man-s-hand-glove-holds-wrench-front-broken-automobile_146671-16168.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/blurred-background-man-s-hand-glove-holds-wrench-front-broken-automobile_146671-16168.jpg?_wi=2",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/beautiful-car-interior-clean-up-service_23-2149212260.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg?_wi=3",
           imageAlt: "engine diagnostic service",
         },
         {
@@ -202,13 +202,13 @@ export default function LandingPage() {
           icon: Shield,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/terms-service-conditions-rule-policy-regulation-concept_53876-124149.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/terms-service-conditions-rule-policy-regulation-concept_53876-124149.jpg?_wi=2",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/white-blank-paper-with-stationeries-smartphone-wooden-table_23-2147885757.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-businesswoman_1098-14872.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-businesswoman_1098-14872.jpg?_wi=1",
           imageAlt: "engine diagnostic service",
         },
       ]}
@@ -256,7 +256,7 @@ export default function LandingPage() {
             text: "Book Now",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mechanic-holding-tire-tire-repair-garage-replacement-winter-summer-tires_146671-18338.jpg?_wi=4",
           imageAlt: "automotive brand partner logo",
         },
         {
@@ -274,7 +274,7 @@ export default function LandingPage() {
             text: "Book Now",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-manager-using-digital-tablet-while-talking-car-mechanics-auto-repair-shop_637285-4225.jpg?_wi=4",
           imageAlt: "automotive brand partner logo",
         },
       ]}
@@ -295,7 +295,7 @@ export default function LandingPage() {
           role: "Architect",
           company: "DesignCo",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-businesswoman_1098-14872.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-businesswoman_1098-14872.jpg?_wi=2",
         },
         {
           id: "2",
